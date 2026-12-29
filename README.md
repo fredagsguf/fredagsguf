@@ -4,9 +4,9 @@ You could say my middle name is AAAA: authentication, authorization, accounting,
 
 ### Things I've made
 
+- **[IAM Analyst Simulator](https://iamsim.lauge.cc)**: six days as a junior IAM analyst. Approve the wrong access on day two and it can come back on day four.
 - **[Ember](https://github.com/fredagsguf/Ember)**: warms your screen at night and turns itself off when you start a game. An open-source f.lux alternative for Windows and Linux.
 - **[VirusTotal Tray](https://github.com/fredagsguf/Virustotal-Tray)**: check a file, URL or IP address with VirusTotal, straight from the Windows tray.
-- **[IAM Analyst Simulator](https://iamsim.lauge.cc)**: six days as a junior IAM analyst. Approve the wrong access on day two and it can come back on day four.
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fredagsguf&theme=transparent" alt="Fredagsguf's GitHub contributions over the past year">
