@@ -6,6 +6,7 @@ It's the mindset I bring to building resilient enterprise security.
 ### Things I've made
 
 - **[IAM Analyst Simulator](https://iamsim.lauge.cc)**: six days as a junior IAM analyst. Approve the wrong access on day two and it can come back on day four.
+- **[Entra access review](https://github.com/fredagsguf/entra-access-review)** (in progress): shows which Entra ID accounts need a look first, such as an admin who hasn't signed in for months, and why. Read-only, with a mock company to try it on.
 - **[Ember](https://github.com/fredagsguf/Ember)**: warms your screen at night and turns itself off when you start a game. An open-source f.lux alternative for Windows and Linux.
 - **[VirusTotal Tray](https://github.com/fredagsguf/Virustotal-Tray)**: check a file, URL or IP address with VirusTotal, straight from the Windows tray.
 
