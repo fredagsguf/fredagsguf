@@ -1,6 +1,7 @@
 Hi, I'm Lauge. I work in enterprise IT in Denmark, and I'm working my way into identity and access management. Day to day that means Active Directory, Entra ID, MFA, and making sure people have the access they need and lose it when they leave.
 
-You could say my middle name is AAAA: authentication, authorization, accounting, auditing. It's the mindset I bring to building resilient enterprise security.
+You could say my middle name is AAAA: authentication, authorization, accounting, auditing.<br>
+It's the mindset I bring to building resilient enterprise security.
 
 ### Things I've made
 
@@ -12,8 +13,12 @@ You could say my middle name is AAAA: authentication, authorization, accounting,
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fredagsguf&theme=transparent" alt="Fredagsguf's GitHub contributions over the past year">
 </p>
 
-### Find me
+<h3 align="center">Find me</h3>
 
-[Portfolio](https://lauge.cc) · [LinkedIn](https://www.linkedin.com/in/lauge-hviid-persson-cybersecurity/) · [TryHackMe](https://tryhackme.com/p/Fredagsguf)
+<p align="center">
+  <a href="https://lauge.cc">Portfolio</a> · <a href="https://www.linkedin.com/in/lauge-hviid-persson-cybersecurity/">LinkedIn</a> · <a href="https://tryhackme.com/p/Fredagsguf">TryHackMe</a>
+</p>
 
-<a href="https://tryhackme.com/p/Fredagsguf"><img src="https://tryhackme-badges.s3.amazonaws.com/Fredagsguf.png" alt="Fredagsguf's TryHackMe badge"></a>
+<p align="center">
+  <a href="https://tryhackme.com/p/Fredagsguf"><img src="https://tryhackme-badges.s3.amazonaws.com/Fredagsguf.png" alt="Fredagsguf's TryHackMe badge"></a>
+</p>
